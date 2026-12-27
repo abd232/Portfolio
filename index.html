@@ -1,0 +1,597 @@
+﻿<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="page.title">Abdallah Abdalrhman | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Abdallah Abdalrhman, a full stack web developer from Ramallah, Palestine, building ASP.NET and React web apps from database to UI."
+    />
+    <meta name="author" content="Abdallah Abdalrhman" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdallah Abdalrhman | Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="ASP.NET & React web apps, from database to UI. See my projects and get in touch."
+    />
+    <meta property="og:url" content="https://abd232.github.io/Portfolio/" />
+    <meta
+      property="og:image"
+      content="https://abd232.github.io/Portfolio/assets/images/homeImages.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- Apply saved theme/language before paint to avoid a flash -->
+    <script>
+      (function () {
+        var theme =
+          localStorage.getItem("theme") ||
+          (window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.setAttribute("data-bs-theme", theme);
+        var lang = localStorage.getItem("lang") || "en";
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      })();
+    </script>
+
+    <link id="bootstrap-css" href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="d-flex justify-content-around h-100 align-items-center">
+          <h4 data-i18n="name">Abdallah Abdalrhman</h4>
+        </div>
+        <nav class="menu">
+          <a class="link" href="#Home" data-i18n="nav.home">Home</a>
+          <a class="link" href="#About" data-i18n="nav.about">About</a>
+          <a class="link" href="#Projects" data-i18n="nav.projects">Projects</a>
+          <a class="link" href="#Skills" data-i18n="nav.skills">Skills</a>
+          <a class="link" href="#Contact" data-i18n="nav.contact">Contact</a>
+          <button
+            type="button"
+            id="lang-toggle"
+            class="header-btn"
+            aria-label="Switch language" data-i18n-attr="aria-label:a11y.lang title:a11y.lang"
+            title="Switch language"
+          >
+            AR
+          </button>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="header-btn"
+            aria-label="Toggle dark mode" data-i18n-attr="aria-label:a11y.theme title:a11y.theme"
+            title="Toggle dark mode"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <a
+            href="javascript:void(0);"
+            class="icon"
+            aria-label="Open menu" data-i18n-attr="aria-label:a11y.menu"
+            onclick="displayNewMenu(this)"
+          >
+            <i class="fa fa-bars"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="Home">
+        <div>
+          <div class="homeArticle">
+            <h1>
+              <span class="hero-name" data-i18n="name">Abdallah Abdalrhman</span
+              ><br />
+              <span class="hero-role" data-i18n="hero.role">Full Stack Developer</span>
+            </h1>
+            <p class="text-gray-600" data-i18n="hero.blurb">
+              I build ASP.NET and React web apps, from the database to the user
+              interface. I'm a Computer Engineer from Ramallah who has worked on
+              real projects with professional teams.
+            </p>
+            <div class="contact-link">
+              <a
+                href="https://www.facebook.com/abod20abod/"
+                class="icon-link"
+                aria-label="Facebook" data-i18n-attr="aria-label:a11y.facebook"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="38"
+                  height="38"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/abdallah-abdalrhman-a62100286/"
+                class="icon-link m-1"
+                aria-label="LinkedIn" data-i18n-attr="aria-label:a11y.linkedin"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="38"
+                  height="38"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a
+                href="https://github.com/abd232"
+                class="icon-link m-1"
+                aria-label="GitHub" data-i18n-attr="aria-label:a11y.github"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="38"
+                  height="38"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                  ></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </a>
+            </div>
+            <div class="buttons-container">
+              <button
+                type="button"
+                onclick="goToContact()"
+                class="btn bg-color-blue"
+                data-i18n="hero.contact"
+              >
+                Get in touch
+              </button>
+              <button
+                type="button"
+                onclick="goToProjects()"
+                class="btn btn-outline-secondary"
+                data-i18n="hero.projects"
+              >
+                View Projects
+              </button>
+              <a
+                href="assets/cv.pdf"
+                download="Abdallah-Abdalrhman-CV.pdf"
+                class="btn btn-outline-primary"
+              >
+                <i class="fa-solid fa-download"></i>
+                <span data-i18n="hero.cv">Download CV</span>
+              </a>
+            </div>
+          </div>
+          <div class="text-center">
+            <img
+              class="homeImage"
+              src="assets/images/homeImages.png"
+              alt="Photo of Abdallah Abdalrhman" data-i18n-attr="alt:hero.imageAlt"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="About" class="reveal">
+        <div>
+          <h1 data-i18n="about.title">About Me</h1>
+          <div class="About-container">
+            <div>
+              <div>
+                <p class="text-gray-600" data-i18n="about.text">
+                  Hi, I'm Abdallah Abdalrhman, a Computer Engineer and
+                  Full-Stack Web Developer specializing in ASP.NET. I completed
+                  intensive full-stack training and I'm currently advancing my
+                  skills by building real projects and improving my development
+                  workflow. I build clean, responsive, and scalable web
+                  applications from database to user interface, and I enjoy
+                  solving real problems and turning ideas into practical
+                  websites and systems. If you have an idea or need a website,
+                  I'm ready to help bring it to life.
+                </p>
+              </div>
+              <div>
+                <h3 data-i18n="about.hobbies">Hobbies</h3>
+                <p class="text-gray-600" data-i18n="about.hobbiesIntro">
+                  When I'm not coding, I enjoy:
+                </p>
+                <ul>
+                  <li data-i18n="about.h1">Reading tech blogs and articles to stay updated.</li>
+                  <li data-i18n="about.h2">Exploring new programming languages and frameworks.</li>
+                  <li data-i18n="about.h3">Playing video games to unwind and relax.</li>
+                  <li data-i18n="about.h4">Playing sports and staying active.</li>
+                  <li data-i18n="about.h5">Going out and spending time with friends.</li>
+                  <li data-i18n="about.h6">Reading books and stories.</li>
+                </ul>
+              </div>
+              <div>
+                <h3 data-i18n="about.interests">Interests & Growth Areas</h3>
+                <ul class="text-gray-600">
+                  <li data-i18n="about.i1">Cloud computing (AWS, GCP, Azure).</li>
+                  <li data-i18n="about.i2">Scalable microservices & high-level system design.</li>
+                  <li data-i18n="about.i3">Improving in UI/UX design.</li>
+                  <li data-i18n="about.i4">Learning modeling and 3D design.</li>
+                  <li data-i18n="about.i5">Improving my communication and leadership skills.</li>
+                </ul>
+              </div>
+              <div>
+                <h3 data-i18n="about.core">Core Skills</h3>
+                <ul class="text-gray-600">
+                  <li>ASP.NET MVC</li>
+                  <li>HTML, CSS, JavaScript</li>
+                  <li data-i18n="about.c3">Database design and management (SQL Server)</li>
+                  <li data-i18n="about.c4">Version control (Git)</li>
+                  <li data-i18n="about.c5">Problem solving and debugging</li>
+                  <li data-i18n="about.c6">Communication and leadership</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <h4 data-i18n="about.journey">Professional Journey</h4>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h4 data-i18n="journey.j0.date">FEB 2026 – Present</h4>
+                    <h3 data-i18n="journey.j0.title">System Administrator | Bank of Palestine | Ramallah</h3>
+                    <ul>
+                      <li data-i18n="journey.j0.p1">
+                        Work on the client side of the core banking application, including internal and SWIFT transfers.
+                      </li>
+                      <li data-i18n="journey.j0.p2">
+                        Fix bugs and look after the servers to make sure the applications run as they should.
+                      </li>
+                      <li data-i18n="journey.j0.p3">
+                        Take part in projects to improve our applications, such as applying ISO 20022 for SWIFT.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h4 data-i18n="journey.j1.date">NOV 2025 – APR 2026</h4>
+                    <h3 data-i18n="journey.j1.title">
+                      Part-Time Full Stack Web Developer Traineeship | Axsos |
+                      Ramallah
+                    </h3>
+                    <p data-i18n="journey.j1.text">
+                      A part-time immersive training program in web
+                      fundamentals, Python, algorithms, and data structures:
+                      620+ coding hours over 20 weeks, including 120 hours of web
+                      fundamentals, 240 hours of Python, 60 hours of algorithms
+                      and data structures, and 2 complete projects (solo and
+                      group), plus LeetCode and HackerRank practice.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h4 data-i18n="journey.j2.date">MAY 2024 – NOV 2024</h4>
+                    <h3 data-i18n="journey.j2.title">
+                      Full Stack Web Developer | Go Global Enterprise Risk
+                      Management & IFRS Solution | Ramallah
+                    </h3>
+                    <ul>
+                      <li data-i18n="journey.j2.p1">
+                        Completed a six-month full-stack web development
+                        traineeship.
+                      </li>
+                      <li data-i18n="journey.j2.p2">
+                        First two months focused on intensive training in web
+                        technologies.
+                      </li>
+                      <li data-i18n="journey.j2.p3">
+                        Spent the following four months working as a web
+                        developer with the team on real projects.
+                      </li>
+                      <li data-i18n="journey.j2.p4">
+                        Gained practical experience with the ASP.NET MVC
+                        framework as a full-stack web developer.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h4 data-i18n="journey.j3.date">OCT 2022 – JUN 2023</h4>
+                    <h3 data-i18n="journey.j3.title">
+                      Research And Development (R&D) | PROGINEER | Ramallah
+                    </h3>
+                    <ul>
+                      <li data-i18n="journey.j3.p1">
+                        Completed university training for three months at
+                        ProGineer.
+                      </li>
+                      <li data-i18n="journey.j3.p2">
+                        Training focused on Python libraries and their practical
+                        applications.
+                      </li>
+                      <li data-i18n="journey.j3.p3">
+                        Learned Object-Oriented Programming (OOP) along with the
+                        concepts of Models, Views, and Controllers (MVC).
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <h4 data-i18n="journey.j4.date">SEP 2018 – FEB 2024</h4>
+                    <h3 data-i18n="journey.j4.title">B.Sc. Computer Engineering | Birzeit University | Ramallah</h3>
+                    <ul>
+                      <li data-i18n="journey.j4.p1">Bachelor's degree in Computer Engineering.</li>
+                      <li data-i18n="journey.j4.p2">
+                        Coursework in programming, data structures, databases,
+                        computer networks, and software engineering.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="Projects" class="reveal">
+        <div>
+          <h2 data-i18n="projects.title">Projects</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">
+            Loaded live from my GitHub.
+          </p>
+          <div class="slideshow-container" id="projects-container">
+            <div class="mySlides project-skeleton" aria-hidden="true"></div>
+            <div class="mySlides project-skeleton" aria-hidden="true"></div>
+          </div>
+          <div class="dots-container" id="projects-dots"></div>
+          <div class="text-center">
+            <a
+              href="https://github.com/abd232?tab=repositories"
+              class="btn btn-outline-primary"
+              target="_blank"
+              rel="noopener"
+              data-i18n="projects.all"
+              >See all on GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="github-activity" class="reveal">
+        <h2 data-i18n="github.title">GitHub Activity</h2>
+        <div class="blue-space"></div>
+        <div class="github-information-container">
+          <div>
+            <p class="number-github">
+              <span id="contributions_number" data-target="200">0</span>+
+            </p>
+            <p data-i18n="github.contributions">Contributions</p>
+          </div>
+          <div>
+            <p class="number-github">
+              <span id="repo_number" data-target="26">0</span>
+            </p>
+            <p data-i18n="github.repos">Repositories</p>
+          </div>
+        </div>
+        <div class="contribution-graph-container">
+          <h3 data-i18n="github.graph">Contribution Graph</h3>
+          <img
+            src="https://ghchart.rshah.org/2563eb/abd232"
+            alt="GitHub contribution graph for abd232" data-i18n-attr="alt:github.graphAlt"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section id="Skills" class="reveal">
+        <h2 class="text-center pt-4" data-i18n="skills.title">Skills</h2>
+        <div class="skills-container">
+          <div>
+            <h3 class="title" data-i18n="skills.backend">Backend</h3>
+            <ul>
+              <li><i class="bi bi-microsoft"></i> <bdi dir="ltr">.NET / ASP.NET MVC</bdi></li>
+              <li><i class="fa-solid fa-leaf"></i> Spring Boot</li>
+              <li><i class="fa-solid fa-database"></i> MySQL</li>
+              <li><i class="fa-solid fa-database"></i> SQL Server</li>
+              <li><i class="fa-solid fa-database"></i> PostgreSQL</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="title" data-i18n="skills.frontend">Frontend</h3>
+            <ul>
+              <li><i class="fa-brands fa-react"></i> React</li>
+              <li><i class="fa-brands fa-html5"></i> HTML</li>
+              <li><i class="fa-brands fa-css3-alt"></i> CSS</li>
+              <li><i class="bi bi-microsoft"></i> Razor Pages</li>
+              <li><i class="fa-brands fa-js"></i> JavaScript</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="title" data-i18n="skills.tools">Tools</h3>
+            <ul>
+              <li><i class="fa-solid fa-code"></i> Visual Studio</li>
+              <li><i class="fa-solid fa-code"></i> VS Code</li>
+              <li><i class="fa-brands fa-git-alt"></i> Git</li>
+              <li><i class="fa-brands fa-github"></i> GitHub</li>
+              <li><i class="fa-brands fa-microsoft"></i> Azure</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="Contact" class="section-container reveal">
+        <div>
+          <div class="m-2 p-2">
+            <h3 class="mb-3" data-i18n="contact.title">Contact Me</h3>
+            <form
+              id="contact-form"
+              action="https://formspree.io/f/mzegynar"
+              method="POST"
+            >
+              <div class="form-floating mb-3">
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="name"
+                  name="name"
+                  required
+                />
+                <label for="name" data-i18n="contact.name">Name</label>
+              </div>
+              <div class="form-floating mb-3">
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="name@example.com"
+                  name="email"
+                  required
+                />
+                <label for="email" data-i18n="contact.email">Email</label>
+              </div>
+              <div class="form-floating mb-3">
+                <textarea
+                  class="form-control"
+                  placeholder="Leave your message here"
+                  id="message"
+                  style="height: 120px"
+                  name="message"
+                  required
+                ></textarea>
+                <label for="message" data-i18n="contact.message">Message</label>
+              </div>
+              <button type="submit" class="btn bg-color-blue" data-i18n="contact.send">
+                Send message
+              </button>
+              <p id="form-status" class="mt-3" role="status"></p>
+            </form>
+          </div>
+          <div class="p-2 m-2 contact-info">
+            <div class="mb-4">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h3 data-i18n="contact.emailTitle">Email</h3>
+                <p><a href="mailto:abdallahabdalrhman54@gmail.com">abdallahabdalrhman54@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="mb-4">
+              <i class="bi bi-telephone"></i>
+              <div>
+                <h3 data-i18n="contact.phone">Phone number</h3>
+                <p><a href="tel:+970593077392" dir="ltr">+970593077392</a></p>
+              </div>
+            </div>
+            <div class="mb-4">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h3 data-i18n="contact.location">Location</h3>
+                <p data-i18n="contact.city">Ramallah, Palestine</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="Footer" class="footer">
+      <div class="d-flex flex-wrap">
+        <div>
+          <h3 data-i18n="footer.title">Portfolio</h3>
+          <p data-i18n="footer.text">
+            Crafting web solutions with passion and expertise in modern
+            technologies. Dedicated to delivering high-quality, user-friendly
+            experiences through collaborative problem-solving.
+          </p>
+        </div>
+        <div class="d-flex w-100 justify-content-center flex-wrap">
+          <div class="col m-auto">
+            <h3 data-i18n="footer.links">Quick links</h3>
+            <ul>
+              <li><a href="#Home" data-i18n="nav.home">Home</a></li>
+              <li><a href="#About" data-i18n="nav.about">About</a></li>
+              <li><a href="#Projects" data-i18n="nav.projects">Projects</a></li>
+              <li><a href="#Skills" data-i18n="nav.skills">Skills</a></li>
+              <li><a href="#Contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3 data-i18n="footer.contact">Contact</h3>
+            <p data-i18n="contact.city">Ramallah, Palestine</p>
+            <p>abdallahabdalrhman54@gmail.com</p>
+            <p dir="ltr">+970593077392</p>
+          </div>
+        </div>
+      </div>
+      <div class="copy-right-container">
+        <p>
+          © <span id="year"></span>
+          <span data-i18n="footer.made">Made by Abdallah Abdalrhman</span>
+          &#10084;&#65039;
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
